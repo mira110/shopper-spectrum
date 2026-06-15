@@ -1,0 +1,18 @@
+# Block ONLY the massive files that crash GitHub
+models/similarity_matrix.pkl
+models/content_similarity.pkl
+models/items_df.pkl
+data/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
